@@ -1,0 +1,1891 @@
+[
+  {
+    "name": "The Gilded Artichoke",
+    "location": "Silver Lake",
+    "type": "upscale bistro",
+    "cuisine": "Farm-to-Table Californian",
+    "rating": 4.5,
+    "price_range": 4,
+    "signatures": [
+      "lavender-rubbed roasted chicken",
+      "heirloom tomato tarts"
+    ],
+    "vibes": [
+      "bohemian chic"
+    ],
+    "environment": null,
+    "description": "The space feels like a high-end greenhouse with reclaimed wood and floor-to-ceiling windows.",
+    "shortcomings": [],
+    "id": 2000001,
+    "source": "curated"
+  },
+  {
+    "name": "Mar de Cortez",
+    "location": "Santa Monica",
+    "type": "casual taqueria",
+    "cuisine": "Baja-style seafood",
+    "rating": 4.2,
+    "price_range": 1,
+    "signatures": [
+      "beer-battered snapper tacos",
+      "zesty octopus ceviche"
+    ],
+    "vibes": [
+      "sun-drenched",
+      "casual"
+    ],
+    "environment": null,
+    "description": "Captures the salt-air energy of the coast, a premier spot for open-air dining near the pier.",
+    "shortcomings": [],
+    "id": 2000002,
+    "source": "curated"
+  },
+  {
+    "name": "Iron & Embers",
+    "location": "Arts District, DTLA",
+    "type": "fine dining",
+    "cuisine": "American steakhouse",
+    "rating": 4.8,
+    "price_range": 4,
+    "signatures": [
+      "45-day dry-aged ribeye with bone marrow chimichurri"
+    ],
+    "vibes": [
+      "moody",
+      "industrial"
+    ],
+    "environment": null,
+    "description": "A space that smells deeply of white oak smoke and masculine sophistication.",
+    "shortcomings": [],
+    "id": 2000003,
+    "source": "curated"
+  },
+  {
+    "name": "Sakura Garden",
+    "location": "Little Tokyo",
+    "type": "intimate restaurant",
+    "cuisine": "Japanese Kaiseki-lite",
+    "rating": 4.9,
+    "price_range": 3,
+    "signatures": [
+      "buttery bluefin tuna belly"
+    ],
+    "vibes": [
+      "zen",
+      "minimalist",
+      "intimate"
+    ],
+    "environment": null,
+    "description": "A quiet escape focused on seasonal perfection, a top-tier destination for serious sushi aficionados.",
+    "shortcomings": [],
+    "id": 2000004,
+    "source": "curated"
+  },
+  {
+    "name": "Pasta & Prose",
+    "location": "West Hollywood",
+    "type": "trattoria",
+    "cuisine": "Modern Italian",
+    "rating": 4.3,
+    "price_range": 3,
+    "signatures": [
+      "theatrical table-side Cacio e Pepe tossed in a massive parmesan wheel"
+    ],
+    "vibes": [
+      "glamorous",
+      "lively"
+    ],
+    "environment": null,
+    "description": "A see-and-be-seen hub where the energy is fueled by chilled prosecco.",
+    "shortcomings": [],
+    "id": 2000005,
+    "source": "curated"
+  },
+  {
+    "name": "The Golden Hummus",
+    "location": "Glendale",
+    "type": "family eatery",
+    "cuisine": "Modern Lebanese",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "signature hummus topped with spiced wagyu beef"
+    ],
+    "vibes": [
+      "warm",
+      "family-style"
+    ],
+    "environment": null,
+    "description": "A bustling environment that makes every guest feel like part of a large, hungry family.",
+    "shortcomings": [],
+    "id": 2000006,
+    "source": "curated"
+  },
+  {
+    "name": "Velvet & Vine",
+    "location": "Pasadena",
+    "type": "wine bar",
+    "cuisine": "French-Mediterranean",
+    "rating": 4.1,
+    "price_range": 2,
+    "signatures": [
+      "duck confit sliders with curated small-batch European labels"
+    ],
+    "vibes": [
+      "romantic",
+      "sophisticated"
+    ],
+    "environment": null,
+    "description": "A small-plates venue within a historic, exposed-brick setting providing a backdrop for evening dates.",
+    "shortcomings": [],
+    "id": 2000007,
+    "source": "curated"
+  },
+  {
+    "name": "The Neon Noodle Bar",
+    "location": "San Gabriel Valley",
+    "type": "fast-casual",
+    "cuisine": "Sichuan street food",
+    "rating": 4.4,
+    "price_range": 1,
+    "signatures": [
+      "numbing Dan Dan noodles",
+      "cumin lamb skewers"
+    ],
+    "vibes": [
+      "cyberpunk",
+      "funky"
+    ],
+    "environment": null,
+    "description": "Attracts a younger crowd, all served under the glow of vibrant pink neon lights.",
+    "shortcomings": [],
+    "id": 2000008,
+    "source": "curated"
+  },
+  {
+    "name": "Sapphire Soul",
+    "location": "Inglewood",
+    "type": "restaurant",
+    "cuisine": "Southern soul food fusion",
+    "rating": 4.7,
+    "price_range": 2,
+    "signatures": [
+      "spicy hot-honey fried chicken",
+      "waffles"
+    ],
+    "vibes": [
+      "vibrant",
+      "soulful",
+      "welcoming"
+    ],
+    "environment": null,
+    "description": "Balances tradition with modern LA flair, as soulful and welcoming as the room itself.",
+    "shortcomings": [],
+    "id": 2000009,
+    "source": "curated"
+  },
+  {
+    "name": "The Obsidian Room",
+    "location": "Downtown LA",
+    "type": "omakase bar",
+    "cuisine": "Experimental Japanese",
+    "rating": 4.9,
+    "price_range": 4,
+    "signatures": [
+      "dry-aged sashimi treated like a work of art"
+    ],
+    "vibes": [
+      "minimalist",
+      "dark-chic"
+    ],
+    "environment": null,
+    "description": "A hushed, focused environment that feels worlds away from the city streets.",
+    "shortcomings": [],
+    "id": 2000010,
+    "source": "curated"
+  },
+  {
+    "name": "The Stone Hearth",
+    "location": "Topanga",
+    "type": "eatery",
+    "cuisine": "New American",
+    "rating": 4.6,
+    "price_range": 3,
+    "signatures": [
+      "foraged mushroom tart"
+    ],
+    "vibes": [
+      "mystical",
+      "woodland",
+      "serene"
+    ],
+    "environment": null,
+    "description": "A serene dining experience where the sound of the wind in the trees is the only soundtrack.",
+    "shortcomings": [],
+    "id": 2000011,
+    "source": "curated"
+  },
+  {
+    "name": "The Copper Pot",
+    "location": "Pasadena",
+    "type": "dining room",
+    "cuisine": "Modern Indian",
+    "rating": 4.7,
+    "price_range": 2,
+    "signatures": [
+      "butter chicken pot pie",
+      "deconstructed samosas"
+    ],
+    "vibes": [
+      "warm",
+      "sophisticated"
+    ],
+    "environment": null,
+    "description": "An elegant space defined by rich copper accents and soft amber lighting.",
+    "shortcomings": [],
+    "id": 2000012,
+    "source": "curated"
+  },
+  {
+    "name": "Noche de Luz",
+    "location": "Silver Lake",
+    "type": "wine bar",
+    "cuisine": "Spanish Tapas",
+    "rating": 4.5,
+    "price_range": 3,
+    "signatures": [
+      "crispy-bottomed paella with curated sherry list"
+    ],
+    "vibes": [
+      "sultry",
+      "dim-lit"
+    ],
+    "environment": null,
+    "description": "Small plates with big impact, encouraging long, lingering evenings on a hidden back patio.",
+    "shortcomings": [],
+    "id": 2000013,
+    "source": "curated"
+  },
+  {
+    "name": "The Silk Road",
+    "location": "Glendale",
+    "type": "fine dining",
+    "cuisine": "Persian",
+    "rating": 4.8,
+    "price_range": 2,
+    "signatures": [
+      "saffron-infused Koobideh kabobs",
+      "herb-heavy stews"
+    ],
+    "vibes": [
+      "opulent",
+      "regal"
+    ],
+    "environment": null,
+    "description": "A room adorned with intricate Persian carpets and crystal chandeliers.",
+    "shortcomings": [],
+    "id": 2000014,
+    "source": "curated"
+  },
+  {
+    "name": "Blue Bayou",
+    "location": "Long Beach",
+    "type": "kitchen",
+    "cuisine": "Cajun & Creole",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "dark rich gumbo",
+      "spicy crawfish etouffee"
+    ],
+    "vibes": [
+      "moody",
+      "soulful"
+    ],
+    "environment": null,
+    "description": "Brings the flavors of New Orleans to the West Coast in a dim-lit room with live jazz.",
+    "shortcomings": [],
+    "id": 2000015,
+    "source": "curated"
+  },
+  {
+    "name": "Seoul Soul",
+    "location": "Koreatown",
+    "type": "hotspot",
+    "cuisine": "Korean BBQ",
+    "rating": 4.5,
+    "price_range": 4,
+    "signatures": [
+      "premium wagyu cuts"
+    ],
+    "vibes": [
+      "high-energy",
+      "industrial"
+    ],
+    "environment": null,
+    "description": "Combines premium wagyu with a loud, rhythmic atmosphere perfect for starting a night out.",
+    "shortcomings": [],
+    "id": 2000016,
+    "source": "curated"
+  },
+  {
+    "name": "Common Thread",
+    "location": "Arts District, DTLA",
+    "type": "tasting room",
+    "cuisine": "New American",
+    "rating": 4.8,
+    "price_range": 1,
+    "signatures": [
+      "smoked koji-aged carrots"
+    ],
+    "vibes": [
+      "industrial",
+      "high-concept"
+    ],
+    "environment": null,
+    "description": "A chef-driven weekly-changing menu in a converted sewing factory with raw concrete and steel.",
+    "shortcomings": [],
+    "id": 2000017,
+    "source": "curated"
+  },
+  {
+    "name": "Midnight in Milan",
+    "location": "Downtown LA",
+    "type": "ristorante",
+    "cuisine": "Northern Italian",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "elevated risotto",
+      "veal osso buco"
+    ],
+    "vibes": [
+      "sultry",
+      "fashionable",
+      "moody"
+    ],
+    "environment": null,
+    "description": "A moody, high-ceilinged room in the Fashion District attracting a stylish, late-night crowd.",
+    "shortcomings": [],
+    "id": 2000018,
+    "source": "curated"
+  },
+  {
+    "name": "The French Laundry",
+    "location": "Yountville",
+    "type": "fine dining institution",
+    "cuisine": "French",
+    "rating": 5.0,
+    "price_range": 4,
+    "signatures": [
+      "nine-course prix-fixe menu where no ingredient is repeated"
+    ],
+    "vibes": [
+      "iconic",
+      "legendary",
+      "intimate"
+    ],
+    "environment": null,
+    "description": "The crown jewel of Napa Valley, three-Michelin-starred with a surprisingly intimate farmhouse setting.",
+    "shortcomings": [],
+    "id": 2000019,
+    "source": "curated"
+  },
+  {
+    "name": "Chez Panisse",
+    "location": "Berkeley",
+    "type": "kitchen",
+    "cuisine": "Californian",
+    "rating": 4.8,
+    "price_range": 1,
+    "signatures": [
+      "simple",
+      "perfect seasonal ingredients"
+    ],
+    "vibes": [
+      "revolutionary",
+      "timeless"
+    ],
+    "environment": null,
+    "description": "Alice Waters' landmark that birthed the farm-to-table movement, a warm copper-lit sanctuary.",
+    "shortcomings": [],
+    "id": 2000020,
+    "source": "curated"
+  },
+  {
+    "name": "CAFE 12 Cafe",
+    "location": "CUMBERLAND",
+    "type": "American Restaurant",
+    "cuisine": "American",
+    "rating": 3.33,
+    "price_range": 2,
+    "signatures": [
+      "DAGORETTE",
+      "FRIED CHICKEN",
+      "FRIED MOROCCAN MEATBALLS",
+      "QUESADILLA",
+      "INTERMEDIATE SCALLOPD ONION RING"
+    ],
+    "vibes": [
+      "Finally a great cafe in an attainable price range with cheap"
+    ],
+    "environment": null,
+    "description": null,
+    "shortcomings": [],
+    "id": 1000004,
+    "source": "full"
+  },
+  {
+    "name": "Salt & Sand",
+    "location": "Manhattan Beach, CA",
+    "type": "Italian",
+    "cuisine": "Upscale",
+    "rating": 4.3,
+    "price_range": 4,
+    "signatures": [],
+    "vibes": [
+      "Casual-Fine dining spot"
+    ],
+    "environment": "Blend beachside relaxation with culinary precision",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000005,
+    "source": "full"
+  },
+  {
+    "name": "The Velvet Lounge",
+    "location": "Beverly Hills",
+    "type": "Continental",
+    "cuisine": "old-Hollywood",
+    "rating": 4.1,
+    "price_range": 3,
+    "signatures": [
+      "tableside steak tartare",
+      "stiff martinis"
+    ],
+    "vibes": [
+      "Timeless glamour of a dim-lit, plush booth"
+    ],
+    "environment": "Crowd that appreciates nostalgia",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000007,
+    "source": "full"
+  },
+  {
+    "name": "The Vinyl Bird",
+    "location": "Highland Park, IL",
+    "type": "Fried Chicken",
+    "cuisine": "Nashville",
+    "rating": 4.2,
+    "price_range": 3,
+    "signatures": [
+      "Honey-brushed biscuits",
+      "Nashville-style seasoning"
+    ],
+    "vibes": [
+      "Warm crackle of analog records"
+    ],
+    "environment": "Retro, vinyl-spinning",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000008,
+    "source": "full"
+  },
+  {
+    "name": "Rustic Olive",
+    "location": "Sherman Oaks",
+    "type": "Italian",
+    "cuisine": "trattoria",
+    "rating": 4.4,
+    "price_range": 1,
+    "signatures": [],
+    "vibes": [],
+    "environment": null,
+    "description": null,
+    "shortcomings": [],
+    "id": 1000010,
+    "source": "full"
+  },
+  {
+    "name": "The Neon Crane",
+    "location": "Westwood",
+    "type": "Sushi",
+    "cuisine": "Fusion",
+    "rating": 4.2,
+    "price_range": null,
+    "signatures": [
+      "spicy tuna crispy rice",
+      "volcano roll"
+    ],
+    "vibes": [
+      "trendy and neon-lit"
+    ],
+    "environment": "modern Tokyo lounge",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000014,
+    "source": "full"
+  },
+  {
+    "name": "Maritime Provisions",
+    "location": "San Pedro, CA",
+    "type": "American",
+    "cuisine": "wharf-style kitchen",
+    "rating": 4.2,
+    "price_range": null,
+    "signatures": [
+      "salty and industrial"
+    ],
+    "vibes": [
+      "captures the essence of the harbor"
+    ],
+    "environment": "right by the docks",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000017,
+    "source": "full"
+  },
+  {
+    "name": "Little Sicily",
+    "location": "San Pedro, CA",
+    "type": "Italian-American deli",
+    "cuisine": "homestyle and bustling",
+    "rating": 4.6,
+    "price_range": 4,
+    "signatures": [],
+    "vibes": [
+      "vintage family photos and the constant chatter of neighborhood regulars"
+    ],
+    "environment": "Description",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000018,
+    "source": "full"
+  },
+  {
+    "name": "The Saffron Loom",
+    "location": "Tehrangeles (Westwood), Auckland",
+    "type": "Persian",
+    "cuisine": "Arabian",
+    "rating": 4.7,
+    "price_range": 4,
+    "signatures": [
+      "tahdig",
+      "cherry-infused albaloo polo"
+    ],
+    "vibes": [
+      "Elegant"
+    ],
+    "environment": "Aromatic",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000019,
+    "source": "full"
+  },
+  {
+    "name": "Cielito Lindo Lounge",
+    "location": "East LA",
+    "type": "Contemporary Mexican cantina",
+    "cuisine": "Festive and soulful",
+    "rating": 4.3,
+    "price_range": 2,
+    "signatures": [
+      "duck carnitas with blackberry mole",
+      "papel picado"
+    ],
+    "vibes": [
+      "Description"
+    ],
+    "environment": "Description",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000020,
+    "source": "full"
+  },
+  {
+    "name": "Willow & Ash",
+    "location": "Eagle Rock, NC",
+    "type": "American",
+    "cuisine": "New American",
+    "rating": 4.5,
+    "price_range": 4,
+    "signatures": [
+      "low-and-slow brisket",
+      "smoked trout salad"
+    ],
+    "vibes": [
+      "cozy and rustic"
+    ],
+    "environment": "wood-burning fireplace",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000022,
+    "source": "full"
+  },
+  {
+    "name": "The Blue Ribbon",
+    "location": "South Pasadena",
+    "type": "Creperie",
+    "cuisine": "French",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "buckwheat galettes",
+      "sweet lemon-sugar crepes"
+    ],
+    "vibes": [
+      "Peaceful, sidewalk-cafe vibe that feels like a small pocket of Paris"
+    ],
+    "environment": "Quaint and charming",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000023,
+    "source": "full"
+  },
+  {
+    "name": "The Urban Orchard",
+    "location": "Mid-Wilshire, San Francisco",
+    "type": "New American",
+    "cuisine": "Professional",
+    "rating": 4.0,
+    "price_range": 4,
+    "signatures": [
+      "kale-and-quinoa power bowls",
+      "seared salmon"
+    ],
+    "vibes": [
+      "Sleek and clean"
+    ],
+    "environment": "Quiet and mid-day friendly",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000024,
+    "source": "full"
+  },
+  {
+    "name": "Taco Nocturna",
+    "location": "Whittier",
+    "type": "Mexican",
+    "cuisine": "moody and artistic night-market stall",
+    "rating": 4.3,
+    "price_range": 1,
+    "signatures": [
+      "vampiro tacos",
+      "charcoal-grilled onions"
+    ],
+    "vibes": [
+      "gritty, street-food energy"
+    ],
+    "environment": "stylish new interior",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000025,
+    "source": "full"
+  },
+  {
+    "name": "The Golden Gyoza",
+    "location": "Gardena",
+    "type": "Japanese",
+    "cuisine": "minimalist",
+    "rating": 4.6,
+    "price_range": 4,
+    "signatures": [],
+    "vibes": [
+      "fast-paced"
+    ],
+    "environment": "wooden stool",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000026,
+    "source": "full"
+  },
+  {
+    "name": "The Velvet Apron",
+    "location": "Bel Air",
+    "type": "French-Californian fine dining",
+    "cuisine": "Opulent estate",
+    "rating": 4.8,
+    "price_range": 2,
+    "signatures": [],
+    "vibes": [
+      "Description"
+    ],
+    "environment": "Description",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000029,
+    "source": "full"
+  },
+  {
+    "name": "Dream X Restaurant",
+    "location": "Phone Lvl B",
+    "type": "Deli",
+    "cuisine": "American",
+    "rating": 4.33,
+    "price_range": 2,
+    "signatures": [
+      "Cellophane Pizza",
+      "Organic Fruit Basket"
+    ],
+    "vibes": [
+      "Happy Hour"
+    ],
+    "environment": "Art Deco",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000031,
+    "source": "full"
+  },
+  {
+    "name": "Smoke & Silk",
+    "location": "Cerritos",
+    "type": "Chinese BBQ",
+    "cuisine": "Modern and sleek",
+    "rating": 4.5,
+    "price_range": 4,
+    "signatures": [
+      "Honey-glazed char siu"
+    ],
+    "vibes": [
+      "Dark wood and dim lighting"
+    ],
+    "environment": "Humble plate of roast duck feel like a luxury experience",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000032,
+    "source": "full"
+  },
+  {
+    "name": "The Salty Pig",
+    "location": "Huntington Beach",
+    "type": "Gastropub",
+    "cuisine": "Rustic",
+    "rating": 3.9,
+    "price_range": 3,
+    "signatures": [
+      "bacon-wrapped dates",
+      "pulled pork sliders"
+    ],
+    "vibes": [
+      "Rowdy"
+    ],
+    "environment": "High ceilings",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000034,
+    "source": "full"
+  },
+  {
+    "name": "Kimchi Kingdom",
+    "location": "Gardena",
+    "type": "Korean comfort food",
+    "cuisine": "Traditional",
+    "rating": 4.7,
+    "price_range": 3,
+    "signatures": [],
+    "vibes": [
+      "- N/A"
+    ],
+    "environment": "- N/A",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000035,
+    "source": "full"
+  },
+  {
+    "name": "The Velvet Bean",
+    "location": "Larchmont Village",
+    "type": "cafe",
+    "cuisine": "European",
+    "rating": 4.4,
+    "price_range": 2,
+    "signatures": [
+      "pour-overs",
+      "pastries"
+    ],
+    "vibes": [
+      "refined and cozy"
+    ],
+    "environment": "peaceful sidewalk-seating",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000036,
+    "source": "full"
+  },
+  {
+    "name": "The Gilded Lily",
+    "location": "West Hollywood",
+    "type": "Fantasy fusion lounge",
+    "cuisine": "French-Vietnamese",
+    "rating": 4.2,
+    "price_range": 2,
+    "signatures": [
+      "Truffled shaking beef",
+      "Silk-infused noodles"
+    ],
+    "vibes": [
+      "Theatrical"
+    ],
+    "environment": "Luxurious",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000037,
+    "source": "full"
+  },
+  {
+    "name": "Urban Harvest",
+    "location": "Pasadena",
+    "type": "deli",
+    "cuisine": "plant-based",
+    "rating": 4.0,
+    "price_range": 2,
+    "signatures": [
+      "smoked carrot \"lox\"",
+      "cold-pressed juices"
+    ],
+    "vibes": [
+      "healthy environment for a quick, guilt-free lunch"
+    ],
+    "environment": "bright and minimalist",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000038,
+    "source": "full"
+  },
+  {
+    "name": "The Alchemist's Kitchen",
+    "location": null,
+    "type": null,
+    "cuisine": "Middle Eastern",
+    "rating": 5.0,
+    "price_range": null,
+    "signatures": [],
+    "vibes": [],
+    "environment": null,
+    "description": null,
+    "shortcomings": [],
+    "id": 1000040,
+    "source": "full"
+  },
+  {
+    "name": "The Golden Hook",
+    "location": "Redondo Beach, CA",
+    "type": "Seafood",
+    "cuisine": "casual and sun-bleached",
+    "rating": 4.4,
+    "price_range": 2,
+    "signatures": [
+      "locally caught yellowtail collars",
+      "grilled oysters"
+    ],
+    "vibes": [
+      "A classic \"shack\" experience"
+    ],
+    "environment": "Rated 4.4/5",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000041,
+    "source": "full"
+  },
+  {
+    "name": "The Sugar Mill",
+    "location": "Glendale",
+    "type": "Dessert",
+    "cuisine": "whimsical and over-the-top",
+    "rating": 3.8,
+    "price_range": 3,
+    "signatures": [
+      "milkshakes",
+      "cake",
+      "macarons"
+    ],
+    "vibes": [
+      "bright, sugar-fueled"
+    ],
+    "environment": "Instagrammer's dream",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000043,
+    "source": "full"
+  },
+  {
+    "name": "Siren's Call",
+    "location": "Malibu",
+    "type": "Seafood",
+    "cuisine": "Fine-dining",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "Spot Prawns",
+      "Sea Urchin"
+    ],
+    "vibes": [
+      "Exclusive and romantic"
+    ],
+    "environment": "Breathtaking view of the sunset",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000045,
+    "source": "full"
+  },
+  {
+    "name": "The Noodle Nest",
+    "location": "San Gabriel",
+    "type": "Chinese",
+    "cuisine": "Hand-Pulled Noodle",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "biang biang noodles",
+      "chili oil",
+      "clean environment"
+    ],
+    "vibes": [
+      "minimalist"
+    ],
+    "environment": "quiet",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000046,
+    "source": "full"
+  },
+  {
+    "name": "The Hearth & Hive",
+    "location": "Eagle Rock",
+    "type": "New American",
+    "cuisine": "rustic and sun-drenched",
+    "rating": 4.4,
+    "price_range": 2,
+    "signatures": [
+      "Honeycomb-topped ricotta toast"
+    ],
+    "vibes": [
+      "cozy and modern farmhouse atmosphere with burning applewood scent"
+    ],
+    "environment": "spacious outdoor patio",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000047,
+    "source": "full"
+  },
+  {
+    "name": "Sakura Skies",
+    "location": "Torrance",
+    "type": "Japanese",
+    "cuisine": "Izakaya",
+    "rating": 4.7,
+    "price_range": 4,
+    "signatures": [
+      "charcoal-grilled yakitori",
+      "chilled agedashi tofu"
+    ],
+    "vibes": [
+      "Serene and traditional"
+    ],
+    "environment": "Authentic and hushed",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000048,
+    "source": "full"
+  },
+  {
+    "name": "The Golden Vine",
+    "location": "Temecula, California",
+    "type": "Italian winery restaurant",
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "handmade lobster ravioli",
+      "estate-grown Cabernet",
+      "sweeping view of the rolling vineyards"
+    ],
+    "vibes": [
+      "stately and scenic"
+    ],
+    "environment": "description of surrounding environment",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000050,
+    "source": "full"
+  },
+  {
+    "name": "Taco Tesoro",
+    "location": "Whittier",
+    "type": "Mexican",
+    "cuisine": "street-food",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "suadero tacos"
+    ],
+    "vibes": [
+      "modern and chic"
+    ],
+    "environment": "bright white space accented with emerald tiles",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000051,
+    "source": "full"
+  },
+  {
+    "name": "Common Thread - Arts District (DTLA)",
+    "location": "Los Angeles, California",
+    "type": "New American",
+    "cuisine": "Experimental",
+    "rating": 4.8,
+    "price_range": 2,
+    "signatures": [
+      "smoked koji-aged carrots"
+    ],
+    "vibes": [
+      "Industrial"
+    ],
+    "environment": "Converted factory",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000052,
+    "source": "full"
+  },
+  {
+    "name": "The Salted Lemon",
+    "location": "Sherman Oaks",
+    "type": "cafe",
+    "cuisine": "Mediterranean",
+    "rating": 4.1,
+    "price_range": 4,
+    "signatures": [
+      "lemon-zest linguine",
+      "grilled halloumi salads"
+    ],
+    "vibes": [
+      "bright and breezy"
+    ],
+    "environment": "yellow-accented patio",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000053,
+    "source": "full"
+  },
+  {
+    "name": "Mariscos El Faro",
+    "location": "Wilmington",
+    "type": "Mexican",
+    "cuisine": "Seafood",
+    "rating": 4.7,
+    "price_range": 3,
+    "signatures": [
+      "Aguachile Verde",
+      "Smoked marlin tacos"
+    ],
+    "vibes": [
+      "Vibrant and no-nonsense"
+    ],
+    "environment": "Gritty, authentic experience where the freshness of the seafood is the undisputed star of the show",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000054,
+    "source": "full"
+  },
+  {
+    "name": "velvet raven",
+    "location": "Burbank",
+    "type": "moody",
+    "cuisine": "gothic",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "dish1",
+      "dish2"
+    ],
+    "vibes": [
+      "Description"
+    ],
+    "environment": "Description",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000055,
+    "source": "full"
+  },
+  {
+    "name": "Ginger & Gold",
+    "location": "Monterey Park, CA",
+    "type": "Cantonese seafood",
+    "cuisine": "Modern",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "ginger-scallion lobster",
+      "honey-glazed walnut shrimp"
+    ],
+    "vibes": [
+      "Sleek and modern dining experience"
+    ],
+    "environment": "Contemporary, light-filled room",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000056,
+    "source": "full"
+  },
+  {
+    "name": "The Harbor Light",
+    "location": "San Pedro",
+    "type": "American seafood grill",
+    "cuisine": "Classic and rugged",
+    "rating": null,
+    "price_range": 2,
+    "signatures": [
+      "fried clams",
+      "cold beer"
+    ],
+    "vibes": [
+      "Authentically tied to the working-class roots of the Los Angeles Port"
+    ],
+    "environment": "Nautical",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000061,
+    "source": "full"
+  },
+  {
+    "name": "The Painted Plate",
+    "location": "DTLA",
+    "type": "Mexican",
+    "cuisine": "Modern",
+    "rating": 4.5,
+    "price_range": 3,
+    "signatures": [
+      "hibiscus-glazed duck",
+      "blue corn tortillas"
+    ],
+    "vibes": [
+      "vibrant and artistic"
+    ],
+    "environment": "gallery for local muralists",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000062,
+    "source": "full"
+  },
+  {
+    "name": "The Neon Noodle",
+    "location": "Koreatown",
+    "type": "Ramen",
+    "cuisine": "Industrial high-energy",
+    "rating": 4.2,
+    "price_range": 2,
+    "signatures": [
+      "spicy black garlic tonkotsu"
+    ],
+    "vibes": [
+      "Heavy metal music and flickering neon signs"
+    ],
+    "environment": "Night-owl population",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000064,
+    "source": "full"
+  },
+  {
+    "name": "The Stone Orchard",
+    "location": "La Cañada Flintridge, CA",
+    "type": "California-inspired elegant and historic estate restaurant",
+    "cuisine": "refined garden-to-table",
+    "rating": 4.6,
+    "price_range": 2,
+    "signatures": [
+      "Signature Dish 1",
+      "Signature Dish 2"
+    ],
+    "vibes": [
+      "elegant Californian restaurant"
+    ],
+    "environment": "refined garden setting",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000065,
+    "source": "full"
+  },
+  {
+    "name": "reservation",
+    "location": "Brooklyn",
+    "type": "American",
+    "cuisine": "Industrial",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "Dry-aged burger",
+      "Crispy duck fat fries"
+    ],
+    "vibes": [
+      "High-octane"
+    ],
+    "environment": "Glass-walled",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000066,
+    "source": "full"
+  },
+  {
+    "name": "The Golden Saffron",
+    "location": "Tehrangeles (Westwood)",
+    "type": "Persian",
+    "cuisine": "Fine-dining",
+    "rating": 4.7,
+    "price_range": 2,
+    "signatures": [
+      "crispy tahdig",
+      "succulent lamb Koobideh"
+    ],
+    "vibes": [
+      "Regal setting of gold-leafed mirrors and crystal chandeliers"
+    ],
+    "environment": "High-end Tehran eatery",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000067,
+    "source": "full"
+  },
+  {
+    "name": "The Neon Mezcal",
+    "location": "Koreatown",
+    "type": "Mexican-Korean Fusion",
+    "cuisine": null,
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "Gochujang-glazed pork belly tacos",
+      "Kimchi-topped nachos"
+    ],
+    "vibes": [
+      "Vibrant and loud"
+    ],
+    "environment": "Hot pink neon lights and K-pop remixes",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000069,
+    "source": "full"
+  },
+  {
+    "name": "Silver Lake Ramen Loft",
+    "location": "Silver Lake, Los Angeles",
+    "type": "Japanese",
+    "cuisine": "minimalist and hip",
+    "rating": 4.2,
+    "price_range": 3,
+    "signatures": [
+      "creamy spicy tuna ramen"
+    ],
+    "vibes": [
+      "bright, plywood-clad space"
+    ],
+    "environment": "some of the best people-watching in the city",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000070,
+    "source": "full"
+  },
+  {
+    "name": "The Iron Lotus",
+    "location": "Chinatown",
+    "type": "Dim Sum",
+    "cuisine": "modern",
+    "rating": 4.4,
+    "price_range": 2,
+    "signatures": [
+      "truffle-oil shrimp dumplings",
+      "wagyu potstickers"
+    ],
+    "vibes": [
+      "Description"
+    ],
+    "environment": "Description",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000073,
+    "source": "full"
+  },
+  {
+    "name": "The Green Gable",
+    "location": "Pasadena",
+    "type": "stately and historic English-style tea house and bistro",
+    "cuisine": "English-style tea house and bistro",
+    "rating": 4.3,
+    "price_range": 1,
+    "signatures": [
+      "The",
+      "Green",
+      "Gable"
+    ],
+    "vibes": [],
+    "environment": null,
+    "description": null,
+    "shortcomings": [],
+    "id": 1000075,
+    "source": "full"
+  },
+  {
+    "name": "Ventura Velvet",
+    "location": "Sherman Oaks",
+    "type": "Italian",
+    "cuisine": "wine bar",
+    "rating": 4.2,
+    "price_range": 2,
+    "signatures": [],
+    "vibes": [
+      "intimate velvet-lined booths"
+    ],
+    "environment": "soft jazz",
+    "description": null,
+    "shortcomings": [
+      "lack of menu items"
+    ],
+    "id": 1000076,
+    "source": "full"
+  },
+  {
+    "name": "Agave & Oak",
+    "location": "Glendale, Arizona",
+    "type": "Restaurant",
+    "cuisine": "Modern Mexican",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [],
+    "vibes": [
+      "Sophisticated and airy modern Mexican dining room"
+    ],
+    "environment": "Chic enviornment with high ceilings and warm terracotta tones that make it a standout in the local dining scene",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000077,
+    "source": "full"
+  },
+  {
+    "name": "<a href='restaurant_url'>The Fog & Finch</a>",
+    "location": "Oakland, California",
+    "type": "Gastropub",
+    "cuisine": "Modern British",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "smoked sturgeon rillettes",
+      "elevated fish and chips"
+    ],
+    "vibes": [
+      "intimate, cozy, wood-paneled room"
+    ],
+    "environment": "navigate-city/oakland/fog-and-finch-lounge",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000079,
+    "source": "full"
+  },
+  {
+    "name": "Citrus & Adobe",
+    "location": "Old Town San Diego, CA",
+    "type": "Baja-Mediterranean",
+    "cuisine": "Grilled",
+    "rating": 4.3,
+    "price_range": 2,
+    "signatures": [
+      "grilled swordfish tacos",
+      "house-made preserve cocktails"
+    ],
+    "vibes": [
+      "Vibrant and sun-drenched"
+    ],
+    "environment": "Courtyard shaded by century-old olive trees and strings of bistro lights",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000080,
+    "source": "full"
+  },
+  {
+    "name": "Indigo Palms",
+    "location": "Palm Springs, CA",
+    "type": "bistro",
+    "cuisine": "retro-glam and mid-century Desert Modern",
+    "rating": 4.2,
+    "price_range": 2,
+    "signatures": [
+      "oasis cocktails",
+      "seared ahi tuna with a date-palm glaze"
+    ],
+    "vibes": [
+      "Turquoise accents and mountain views"
+    ],
+    "environment": "defined by",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000081,
+    "source": "full"
+  },
+  {
+    "name": "Canyon Canteen",
+    "location": "Ojai",
+    "type": "Plant-Based cafe",
+    "cuisine": "Relaxed, earthy",
+    "rating": 4.4,
+    "price_range": 2,
+    "signatures": [
+      "Pink Moment smoothies",
+      "Turmeric-roasted cauliflower"
+    ],
+    "vibes": [
+      "Spiritual vibe"
+    ],
+    "environment": "Rustic outdoor garden",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000086,
+    "source": "full"
+  },
+  {
+    "name": "The Marble Arch",
+    "location": "Laguna Beach",
+    "type": "restaurant",
+    "cuisine": "Mediterranean",
+    "rating": 4.9,
+    "price_range": 2,
+    "signatures": [
+      "grilled branzino",
+      "tide"
+    ],
+    "vibes": [
+      "Theatrical and upscale"
+    ],
+    "environment": "Built into the side of a sea cave",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000087,
+    "source": "full"
+  },
+  {
+    "name": "The Velvet Poppy",
+    "location": "San Luis Obispo",
+    "type": "bistro",
+    "cuisine": "Central Coast",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "tri-tip sandwiches",
+      "blackberry-infused salads"
+    ],
+    "vibes": [
+      "charming and eclectic"
+    ],
+    "environment": "courtyard surrounded by climbing ivy and the sound of a bubbling stone fountain",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000088,
+    "source": "full"
+  },
+  {
+    "name": "The Golden Gate Lounge",
+    "location": "Sausalito",
+    "type": "Continental bistro",
+    "cuisine": "Nautical",
+    "rating": 4.2,
+    "price_range": 4,
+    "signatures": [],
+    "vibes": [
+      "'../../assets/sausalito.jpg', Glamorous and nautical ambiance with towering seafood towers and crisp martinis. Price range: $$$$"
+    ],
+    "environment": "'../../assets/sausalito.jpg', Offering a refined, glass-walled environment that feels like being on the deck of a luxury yacht.",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000089,
+    "source": "full"
+  },
+  {
+    "name": "The Silk Noodle",
+    "location": "Irvine",
+    "type": "beet noodle house",
+    "cuisine": "minimalist efficiency",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [],
+    "vibes": [
+      "clean wood-toned space"
+    ],
+    "environment": "caters to the city’s discerning international community and university students",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000091,
+    "source": "full"
+  },
+  {
+    "name": "Sea & Stone",
+    "location": "La Jolla, California",
+    "type": "seafood",
+    "cuisine": "fine-dining",
+    "rating": 4.9,
+    "price_range": 2,
+    "signatures": [
+      "spiny lobster",
+      "sea urchin"
+    ],
+    "vibes": [
+      "Opulent and romantic"
+    ],
+    "environment": "Breathtaking view of the Pacific",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000092,
+    "source": "full"
+  },
+  {
+    "name": "Your Restaurant Name Here",
+    "location": "Your Restaurant Location Here",
+    "type": "Your Restaurant Type Here",
+    "cuisine": "Your Restaurant Food Style Here",
+    "rating": null,
+    "price_range": null,
+    "signatures": [],
+    "vibes": [],
+    "environment": "Your Restaurant Environment Here",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000094,
+    "source": "full"
+  },
+  {
+    "name": "Brian Tracy Criterion-Grill.",
+    "location": "Toronto, Ontario, Canada",
+    "type": "American (New)",
+    "cuisine": null,
+    "rating": 4.5,
+    "price_range": 1,
+    "signatures": [],
+    "vibes": [],
+    "environment": null,
+    "description": null,
+    "shortcomings": [],
+    "id": 1000095,
+    "source": "full"
+  },
+  {
+    "name": "Taco de la Tierra",
+    "location": "Indio, CA",
+    "type": "Mexican",
+    "cuisine": "Traditional",
+    "rating": 4.7,
+    "price_range": 4,
+    "signatures": [
+      "Slow-cooked carnitas",
+      "Handmade flour tortillas"
+    ],
+    "vibes": [
+      "Vibrant and cozy"
+    ],
+    "environment": "Stylish and low-slung",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000098,
+    "source": "full"
+  },
+  {
+    "name": "The Iron Forge",
+    "location": "Truckee, CA",
+    "type": "Steakhouse",
+    "cuisine": "Mountain-Style",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "bison ribeye",
+      "huckleberry-glazed elk"
+    ],
+    "vibes": [
+      "ample pine beams and a central stone fireplace"
+    ],
+    "environment": "grand lodge",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000101,
+    "source": "full"
+  },
+  {
+    "name": "Tower Terrace",
+    "location": "Sacramento, CA",
+    "type": "International",
+    "cuisine": "landmark",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "French Toast"
+    ],
+    "vibes": [
+      "lush and vibrant"
+    ],
+    "environment": "outdoor",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000104,
+    "source": "full"
+  },
+  {
+    "name": "La Vacherie",
+    "location": "1081 Spring St, Beverly Hills, California, 90210",
+    "type": "French",
+    "cuisine": "Gastronomic",
+    "rating": 4.5,
+    "price_range": null,
+    "signatures": [],
+    "vibes": [
+      "Relaxing"
+    ],
+    "environment": "Outdoor",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000106,
+    "source": "full"
+  },
+  {
+    "name": "La Cucina Italiana",
+    "location": "123 Main Street",
+    "type": "Italian",
+    "cuisine": "Traditional",
+    "rating": null,
+    "price_range": null,
+    "signatures": [],
+    "vibes": [],
+    "environment": "Formal",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000107,
+    "source": "full"
+  },
+  {
+    "name": "The Velvet Orchard",
+    "location": "Ojai, CA",
+    "type": "Restaurant",
+    "cuisine": "Plant-Based",
+    "rating": 4.6,
+    "price_range": 4,
+    "signatures": [
+      "Walnut-crusted 'steaks'",
+      "Lavender-honey sorbet"
+    ],
+    "vibes": [
+      "Dreamy and ethereal"
+    ],
+    "environment": "Outdoor space with a Pink Moment sunset",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000109,
+    "source": "full"
+  },
+  {
+    "name": "The Gilded Rose",
+    "location": "Pasadena, CA",
+    "type": "Restaurant",
+    "cuisine": "Afternoon Tea",
+    "rating": 4.1,
+    "price_range": 4,
+    "signatures": [
+      "Gold-leafed pastries",
+      "Sandwiches"
+    ],
+    "vibes": [
+      "Glamorous and theatrical"
+    ],
+    "environment": "Crystal chandeliers, floral wallpapers, live harp music",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000110,
+    "source": "full"
+  },
+  {
+    "name": "The Neon Koi",
+    "location": "Japantown (San Jose)",
+    "type": "restaurant",
+    "cuisine": "cyberpunk",
+    "rating": 4.0,
+    "price_range": 2,
+    "signatures": [],
+    "vibes": [],
+    "environment": "trendy",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000112,
+    "source": "full"
+  },
+  {
+    "name": "The Glass Onion",
+    "location": "Davis",
+    "type": "bistro",
+    "cuisine": "Farm-to-Table",
+    "rating": 4.5,
+    "price_range": 2,
+    "signatures": [
+      "seasonal vegetable risotto"
+    ],
+    "vibes": [
+      "relaxed"
+    ],
+    "environment": "bright, airy room",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000114,
+    "source": "full"
+  },
+  {
+    "name": "La Fontaine",
+    "location": "Baltimore, MD",
+    "type": "Italian",
+    "cuisine": "Modern Italian",
+    "rating": 5.0,
+    "price_range": 4,
+    "signatures": [
+      "Sfrutti del Neue",
+      "Porchetta with hair-tail alburno"
+    ],
+    "vibes": [
+      "The menu changes with the seasons and the weather, but all of the offerings reflect the chef's passion for southern cuisine."
+    ],
+    "environment": "The restaurant's warm glowing interior is more focused on creating an intimate and informal setting than on exteriors.",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000115,
+    "source": "full"
+  },
+  {
+    "name": "Café Beaujolais",
+    "location": "Mendocino",
+    "type": "French-Californian",
+    "cuisine": "Classics",
+    "rating": 4.7,
+    "price_range": 1,
+    "signatures": [
+      "Liberty Farms duck",
+      "wild-caught local seafood"
+    ],
+    "vibes": [
+      "A refined and historic house."
+    ],
+    "environment": "The bright yellow 1893 Victorian",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000116,
+    "source": "full"
+  },
+  {
+    "name": "Granzella's",
+    "location": "Williams",
+    "type": "Italian-American",
+    "cuisine": "uniquely \"Old California\" roadside experience",
+    "rating": 4.0,
+    "price_range": 2,
+    "signatures": [
+      "massive Muffuletta sandwiches",
+      "jars of house-made olives"
+    ],
+    "vibes": [
+      "quirky and expansive"
+    ],
+    "environment": "part deli, part taxidermy-filled lounge, part bakery",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000117,
+    "source": "full"
+  },
+  {
+    "name": "The Neon Lotus",
+    "location": "Seattle, WA",
+    "type": "Korean fusion",
+    "cuisine": "Modern",
+    "rating": 4.7,
+    "price_range": 3,
+    "signatures": [],
+    "vibes": [
+      "Vibrant neo-noir aesthetic"
+    ],
+    "environment": "Late-night dining",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000120,
+    "source": "full"
+  },
+  {
+    "name": "Saffron & Sage",
+    "location": "Glendale, AZ",
+    "type": "Persian",
+    "cuisine": "Traditional",
+    "rating": 4.8,
+    "price_range": 2,
+    "signatures": [
+      "Lamb Koobideh",
+      "Saffron-infused Rice"
+    ],
+    "vibes": [
+      "Quiet elegance"
+    ],
+    "environment": "Intricate gold-leaf decor & Plush velvet seating",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000121,
+    "source": "full"
+  },
+  {
+    "name": "Cactus Flower",
+    "location": "Echo Park, Los Angeles",
+    "type": "Mexican",
+    "cuisine": "Vegan",
+    "rating": 4.2,
+    "price_range": 3,
+    "signatures": [
+      "jackfruit carnitas",
+      "house-made cashew crema"
+    ],
+    "vibes": [
+      "Boho-chic"
+    ],
+    "environment": "Sun-drenched",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000122,
+    "source": "full"
+  },
+  {
+    "name": "Velvet Dragon",
+    "location": "Chinatown, Taipei",
+    "type": "Dim Sum",
+    "cuisine": "Modern",
+    "rating": 4.1,
+    "price_range": 3,
+    "signatures": [
+      "Truffle-infused siu mai",
+      "Charcoal custard bun"
+    ],
+    "vibes": [
+      "Minimalist and social casual"
+    ],
+    "environment": "Ideal spot for younger generation of foodies",
+    "description": null,
+    "shortcomings": [
+      "Price range is not explicit"
+    ],
+    "id": 1000123,
+    "source": "full"
+  },
+  {
+    "name": "Blue Velvet",
+    "location": "West Hollywood, CA",
+    "type": "American",
+    "cuisine": "Speakeasy",
+    "rating": 4.5,
+    "price_range": 3,
+    "signatures": [
+      "Prime rib"
+    ],
+    "vibes": [
+      "Moody"
+    ],
+    "environment": "Dimmed candlelight, Live jazz",
+    "description": null,
+    "shortcomings": [],
+    "id": 1000125,
+    "source": "full"
+  }
+]

@@ -1,0 +1,3 @@
+# Install only what you use (LLM_PROVIDER=watsonx / anthropic)
+ibm-watsonx-ai==1.4.7
+anthropic>=0.84.0

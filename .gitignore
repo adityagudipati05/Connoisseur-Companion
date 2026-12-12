@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+*.egg-info/
+# runtime artefacts
+data/chroma/
+data/images/recipes/*
+!data/images/recipes/.gitkeep
+data/processed/*.bak
+# frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
